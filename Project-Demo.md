@@ -13,7 +13,6 @@ War over special Recipe is a double fighting game. The subjective goal of the ga
 
 
 ## Dark mode (level5)
-![屏幕截图(1)](https://user-images.githubusercontent.com/90576832/133714763-54324110-1db8-4889-84f0-92fdb9896ca2.png)
 
 
 ## Win screen
