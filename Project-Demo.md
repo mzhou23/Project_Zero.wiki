@@ -6,5 +6,19 @@ War over special Recipe is a double fighting game. The subjective goal of the ga
 
 # Demo of the game
 
-##start screen
+## start screen
+
+
+## Normal levels (level1-4)
+
+
+## Dark mode (level5)
+
+
+## Win screen
+
+
+## lose screen
+
+> I also record some video demo in *[google drive](https://docs.google.com/presentation/d/1lIuzTtGhplCLT45Zmn3Yvcoynq3Mr2lMn6DQ-Me6P5M/edit?usp=sharing)*. Check it if you need!
 
